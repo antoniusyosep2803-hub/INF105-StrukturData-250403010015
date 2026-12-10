@@ -1,9 +1,10 @@
 # Praktikum 10 — Binary Search Tree (BST) dan Simulasi Rotasi AVL
 
 ## Identitas Mahasiswa
+
 - Nama: Antonius Yosep
 - NIM: 250403010015
-- Kelas: **Isi sesuai kelas Anda**
+- Kelas: TI B
 
 ## Daftar Berkas
 - `praktikum_10.py` — implementasi BST, penghapusan, tinggi pohon, Balance Factor, dan rotasi AVL.
