@@ -10,7 +10,7 @@
 - `praktikum_10.py` — implementasi BST, penghapusan, tinggi pohon, Balance Factor, dan rotasi AVL.
 - `test_praktikum_10.py` — pengujian otomatis menggunakan `unittest`.
 
-## Cara Menjalankan
+## Cara Menjalankan program
 Buka terminal pada folder `pertemuan-10`, lalu jalankan:
 
 ```bash
@@ -56,12 +56,9 @@ In-Order Predecessor adalah nilai terbesar pada subtree kiri dari simpul yang ak
 
 Red-Black Tree menjaga tinggi pohon tetap seimbang dengan aturan warna dan rotasi, tetapi umumnya melakukan penyeimbangan yang lebih longgar dibandingkan AVL. Akibatnya, operasi penyisipan dan penghapusan sering membutuhkan lebih sedikit penyesuaian. Untuk struktur key-value umum yang melakukan banyak perubahan data, kompromi ini membuat Red-Black Tree efisien secara keseluruhan. AVL memiliki keseimbangan lebih ketat sehingga pencarian dapat sedikit lebih cepat, tetapi biaya pemeliharaan keseimbangannya dapat lebih besar. Keduanya menjaga operasi utama tetap berorde logaritmik.
 
-## Catatan Screenshot
-Tambahkan screenshot asli dari terminal setelah menjalankan:
-1. `python praktikum_10.py`
-2. `python -m unittest test_praktikum_10.py`
-
-Screenshot belum disertakan otomatis; ambil dari komputer Anda menggunakan `Windows + Shift + S`, lalu simpan di folder ini atau masukkan ke README sebelum dikumpulkan.
+## hasil Screenshot
+1. `![alt text](image.png)`
+2. `![alt text](image-1.png)`
 
 ## Pengumpulan ke GitHub
 Dari folder utama repositori, jalankan:
@@ -72,5 +69,3 @@ git add pertemuan-10/
 git commit -m "docs & feat(pertemuan-10): complete custom BST CRUD, AVL rotations, and unit tests"
 git push origin main
 ```
-
-Setelah berhasil, buka repositori GitHub dan salin URL folder `pertemuan-10` untuk dikumpulkan di SPADA.
